@@ -37,10 +37,10 @@ window.FOOD_IMAGES = {
  },
  "rest-kosher-delight": {
   "file": "rest-kosher-delight.jpg",
-  "credit": "הבניין ברחוב Grzybowska 2"
+  "credit": "הבניין ברחוב Grzybowska 2 · איור שנוצר ב־Gemini על פי צילום"
  },
  "rest-bekef": {
   "file": "rest-bekef.jpg",
-  "credit": "חזית BeKeF"
+  "credit": "חזית BeKeF · איור שנוצר ב־Gemini על פי צילום"
  }
 };
